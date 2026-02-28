@@ -1,0 +1,24 @@
+# Generated data files (large, regenerate with scripts)
+data/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+env/
+
+# Generated charts (regenerate with scripts)
+visualizations/charts/
+
+# Cost analysis output
+cost_analysis/cost_comparison_results.csv
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
